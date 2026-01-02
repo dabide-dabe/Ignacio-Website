@@ -1,0 +1,310 @@
+/* ===== Navigation ===== */
+/* ===== Google Font ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Root Colors ===== */
+:root {
+  --bg-color: #0d0d0d;
+  --card-color: #151515;
+  --text-color: #ffffff;
+  --muted-text: #aaaaaa;
+  --accent: #e63946; /* red accent */
+}
+
+/* ===== Body ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--text-color);
+}
+
+/* ===== Container ===== */
+.container {
+  width: 85%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* ===== Header / Hero ===== */
+header {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+/* Text Side */
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero-text h1 span {
+  color: var(--accent);
+}
+
+.hero-text p {
+  margin: 20px 0;
+  color: var(--muted-text);
+  max-width: 500px;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* Image */
+.hero-img img {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--accent);
+}
+
+/* ===== Sections ===== */
+section {
+  padding: 80px 0;
+}
+
+/* Section Title */
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--accent);
+}
+
+/* Card Style */
+.card {
+  background: var(--card-color);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* ===== Navigation ===== */
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  padding: 20px;
+}
+
+/* Base button style */
+.navbar a {
+  position: relative;
+  text-decoration: none;
+  color: #ffffff;
+  padding: 12px 22px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 30px;
+  border: 2px solid transparent; /* hidden border */
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.25s ease;
+}
+
+/* Hover effect — red accent border appears */
+.navbar a:hover {
+  border-color: #e63946;
+  color: #e63946;
+  box-shadow: 0 0 12px rgba(230, 57, 70, 0.45);
+  transform: translateY(-3px);
+}
+
+/* Click effect (optional) */
+.navbar a:active {
+  transform: scale(0.97);
+}
+
+
+/* ===== About ===== */
+#about p {
+  color: var(--muted-text);
+}
+
+/* ===== Basic info ===== */
+.info-list {
+  margin-top: 20px;
+}
+
+.info-list li {
+  margin-bottom: 10px;
+  color: var(--muted-text);
+}
+
+/* ===== Hobbies ===== */
+.hobbies-list {
+  margin-top: 20px;
+}
+
+.hobbies-list li {
+  margin-bottom: 10px;
+  color: var(--muted-text);
+}
+
+
+/* ===== Projects ===== */
+.projects-list {
+  margin-top: 20px;
+}
+
+.projects-list li {
+  margin-bottom: 10px;
+  color: var(--muted-text);
+}
+
+/* ===== Skills ===== */
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.skill-item {
+  background: var(--card-color);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.skill-item:hover {
+  transform: translateY(-5px);
+  border: 1px solid var(--accent);
+}
+
+/* ===== Contact ===== */
+#contact p {
+  margin: 10px 0;
+  color: var(--muted-text);
+}
+
+#contact a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 30px 0;
+  color: var(--muted-text);
+  font-size: 0.9rem;
+}
+/* ===== About ===== */
+#about p {
+  color: var(--muted-text);
+}
+
+/* ===== Basic info ===== */
+.info-list {
+  margin-top: 20px;
+}
+
+.info-list li {
+  margin-bottom: 10px;
+  color: var(--muted-text);
+}
+
+/* ===== Hobbies ===== */
+.hobbies-list {
+  margin-top: 20px;
+}
+
+.hobbies-list li {
+  margin-bottom: 10px;
+  color: var(--muted-text);
+}
+
+
+/* ===== Projects ===== */
+.projects-list {
+  margin-top: 20px;
+}
+
+.projects-list li {
+  margin-bottom: 10px;
+  color: var(--muted-text);
+}
+
+/* ===== Skills ===== */
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.skill-item {
+  background: var(--card-color);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.skill-item:hover {
+  transform: translateY(-5px);
+  border: 1px solid var(--accent);
+}
+
+/* ===== Contact ===== */
+#contact p {
+  margin: 10px 0;
+  color: var(--muted-text);
+}
+
+#contact a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 30px 0;
+  color: var(--muted-text);
+  font-size: 0.9rem;
+}
